@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+_deps/
+__pycache__/
+.env
+*.gguf
+*.safetensors
+models/
+.venv
